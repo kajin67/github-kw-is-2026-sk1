@@ -12,7 +12,7 @@ while(again.ToLower() == "a" )
     Console.WriteLine("*************************************");
     Console.WriteLine("** Generátor - max, min, hodiny ***");
     Console.WriteLine("*************************************");
-    Console.WriteLine("*********** Tomáš Žižka *************");
+    Console.WriteLine("*********** Karel Wepper *************");
     Console.WriteLine("*************************************");
     Console.WriteLine();
     Console.WriteLine();
